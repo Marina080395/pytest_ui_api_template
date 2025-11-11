@@ -1,5 +1,3 @@
-# pytest_ui_api_template
-
 # Framework-architecture
 ## **Дипломная работа. Архитектура фреймворка.**
 
