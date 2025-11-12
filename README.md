@@ -23,6 +23,7 @@
  ## Структура
  pages - классы
  * `api_page.py`
+ * `MainPage.py`
 
 tests - тесты
 * `tests/test_api.py` 
