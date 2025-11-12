@@ -1,0 +1,7 @@
+# Основные зависимости
+requests
+pytest
+selenium
+allure-pytest
+flake8
+allure-python-commons
